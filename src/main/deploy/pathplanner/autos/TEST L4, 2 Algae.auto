@@ -1,0 +1,43 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Middle Start to Middle Reef"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "discard algae 1"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "pick up algae 2"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "bring to barge"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "(Near) Middle Start to Top Station"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

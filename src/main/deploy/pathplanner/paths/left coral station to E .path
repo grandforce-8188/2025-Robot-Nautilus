@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.21875,
+        "y": 6.989
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.40825,
+        "y": 6.3065
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 2.53865625,
+        "y": 4.269968749999999
+      },
+      "prevControl": {
+        "x": 2.8903110981445614,
+        "y": 5.507837364056861
+      },
+      "nextControl": {
+        "x": 2.145,
+        "y": 2.8842499999999998
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.13825,
+        "y": 2.523499999999999
+      },
+      "prevControl": {
+        "x": 4.017,
+        "y": 0.8464999999999998
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 120.0183674276091
+  },
+  "reversed": false,
+  "folder": "left coral station to X",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -50.82634202955571
+  },
+  "useDefaultConstraints": true
+}
